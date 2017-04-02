@@ -1,6 +1,6 @@
 ## Program Flow
 
-![program-flow](program-flow.jpg)
+![program-flow](images/program-flow.jpg)
 
 ## Test flow
 
