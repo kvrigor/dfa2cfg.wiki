@@ -1,7 +1,7 @@
 ## Program Flow
 
-![program-flow](images/program-flow.jpg)
+![program-flow](wiki/images/program-flow.jpg)
 
 ## Test flow
 
-![test-flow](images/test-flow.jpg)
+![test-flow](wiki/images/test-flow.jpg)
