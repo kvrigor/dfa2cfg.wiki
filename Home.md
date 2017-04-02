@@ -1,7 +1,7 @@
 ## Program Flow
 
-<insert image here>
+![program-flow](images/program-flow.jpg)
 
 ## Test flow
 
-<insert image here>
+![test-flow](images/test-flow.jpg)
