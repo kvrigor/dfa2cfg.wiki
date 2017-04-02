@@ -1,7 +1,7 @@
-# Program Flow
+## Program Flow
 
 <insert image here>
 
-# Test flow
+## Test flow
 
 <insert image here>
