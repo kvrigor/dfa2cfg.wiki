@@ -37,3 +37,7 @@ A CFG is a 4-tuple, as discussed above, so, in order to convert from DFA to CFG,
     2. For each transition function Q x Σ → Q in DFA, we add a rule R in the CFG
     3. For each accept state F ⊆ Q in DFA, we add a rule R → ε.
     4. 
+
+A sample DFA to CFG conversion is shown in the image below:
+
+![](C:\Users\JohnEric\Desktop\DFA2CFG.jpg)
