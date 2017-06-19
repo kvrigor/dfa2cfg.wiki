@@ -14,8 +14,22 @@ Top of the GUI will show the toolbar functions that can be done in creating a DF
 
 
 **SAMPLE DFA TO CFG**
-1. Select Add State function and click any blank space in the GUI to add in a state.
-Notice that the list view is also updated with the state names once each state is added.
+Let's try creating a DFA that accepts exactly two 0's and let the GUI convert it to a context free grammar.
+1. First, select add state function and click any blank space in the GUI to add in a state. The example below adds 'A', 'B', and 'C', as states.
+Observe that the list view is also updated with the state names once each state is added.
 
 
-2. 
+2. Select Start State function and click any state that you want to be the start state. 'A' was selected as start state for the example below
+Observe that an empty incoming edge is pointed into it and the list view will also show that 'A' 'IsStart = True'.
+
+
+3. Select Accept State function and click any state that you want to be the accept state. 'C' was selected as the accept state for the example below.
+Observe that state 'C' became a double circled state, this determines that this is the accept state. List view also show that 'C' 'IsAccept = True'.
+
+
+4. Select Connect 0 function and first select the state that you want the edge to exit from, then select the next state that you want the edge to go to.
+Observe that DFA list view state names, and CFG rules are updated with input 0.
+
+
+5. Lastly, select Connect 1 function to add in edges for '1' alphabet. Same steps as what you did for Connect 0.
+Observe that DFA list view state names, and CFG rules are updated with input 1. This is now the CFG for the DFA that we just created.
