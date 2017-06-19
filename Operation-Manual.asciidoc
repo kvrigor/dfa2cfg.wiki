@@ -11,7 +11,7 @@ Top of the GUI will show the toolbar functions that can be done in creating a DF
     5. Connect 0/1 - select a state that will be the end of the edge, then select a different state that will be the pointer of the edge.
     6. Clear - to clear the screen
 
-![](https://s-media-cache-ak0.pinimg.com/originals/5a/63/63/5a636335901b979ed7c663feb6ac5fe0.jpg)
+
 
 
 **SAMPLE DFA TO CFG**
