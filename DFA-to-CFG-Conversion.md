@@ -40,4 +40,4 @@ A CFG is a 4-tuple, as discussed above, so, in order to convert from DFA to CFG,
 
 A sample DFA to CFG conversion is shown in the image below:
 
-![](C:\Users\JohnEric\Desktop\DFA2CFG.jpg)
+![](C:\Users\charissa.reyes\Desktop\test.png)
