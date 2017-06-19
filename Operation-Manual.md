@@ -15,7 +15,7 @@ Top of the GUI will show the toolbar functions that can be done in creating a DF
 
 
 **SAMPLE DFA TO CFG**
-Let's try creating a DFA that accepts exactly two 0's and let the GUI convert it to a context free grammar.
+Let's try creating a DFA that accepts a minimum of two 0's and let the GUI convert it to a context free grammar.
 1. First, select add state function and click any blank space in the GUI to add in a state. The example below adds 'A', 'B', and 'C', as states.
 Observe that the list view is also updated with the state names once each state is added.
 
