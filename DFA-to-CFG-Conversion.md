@@ -33,7 +33,7 @@ A context-free grammar is a 4-tuple (V, Σ, R, S) where:
 
 In order to convert from DFA to CFG, we should determine and create all the 4-tuples through the following steps:
 
-    1. For each state Q in the DFA, we make a variable V in the CFG.
+    1. For each state Q in the DFA, we make a variable V in the CFG. Start state will be denoted as S.
     2. For each transition function Q x Σ → Q in DFA, we add a rule R in the CFG
     3. For each accept state F ⊆ Q in DFA, we add a rule R → ε.
 
