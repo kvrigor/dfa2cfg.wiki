@@ -15,4 +15,7 @@ Top of the GUI will show the toolbar functions that can be done in creating a DF
 
 **SAMPLE DFA TO CFG**
 1. Select Add State function and click any blank space in the GUI to add in a state.
+Notice that the list view is also updated with the state names once each state is added.
 
+
+2. 
