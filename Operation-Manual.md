@@ -1,4 +1,4 @@
-**DFA2CFG GUI**
+![](https://s-media-cache-ak0.pinimg.com/originals/21/da/f9/21daf95b873d0f0d493107579dc013fb.jpg)
 
 DFA2CFG converter is a user friendly GUI that converts DFA to CFG. DFA will be created by user on the left of the GUI, upper right box will contain the list view for the DFA, while the lower right box will contain the CFG for the converted DFA.
 
