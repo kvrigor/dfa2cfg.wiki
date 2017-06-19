@@ -3,6 +3,7 @@
 DFA2CFG converter is a user friendly GUI that converts DFA to CFG. DFA will be created by user on the left of the GUI, upper right box will contain the list view for the DFA, while the lower right box will contain the CFG for the converted DFA.
 
 Top of the GUI will show the toolbar functions that can be done in creating a DFA such as:
+
     1. Add State - adds states with state names starting with 'A', 'B', 'C',..., and so on;
     2. Delete State - select a state to be deleted;
     3. Start State - select a start state, when selected an empty incoming edge;
