@@ -32,4 +32,4 @@ Observe that state 'C' became a double circled state, this determines that this 
 Observe that DFA list view state names for each alphabet is also updated.
 ![](https://d.img.vision/dfa2cfg/4_connect.jpg)
 
-5. Once you are done creating the DFA, the GUI is smart enough to know if it is a valid DFA, if valid, then its equivalent CFG will display on the lower left of the GUI, else, nothing will display.
+5. Once you are done creating the DFA, the GUI is smart enough to know if it is a valid DFA, if valid, then list view on upper right will turn green color and its equivalent CFG will display on the lower right of the GUI, else, nothing will display and list view will show red color.
