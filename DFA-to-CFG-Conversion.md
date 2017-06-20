@@ -39,4 +39,4 @@ In order to convert from DFA to CFG, we should determine and create all the 4-tu
 
 A sample DFA to CFG conversion is shown in the image below:
 
-![](C:\Users\charissa.reyes\Desktop\test.png)
+![](https://d.img.vision/dfa2cfg/4_connect.jpg)
